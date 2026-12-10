@@ -1,0 +1,525 @@
+{
+ "01_new_game": {
+  "cash": 1000000000,
+  "bank": 0,
+  "car": "Sarbon Konsept",
+  "homeGateOpen": false,
+  "npcIdentities": 40,
+  "prompt": "Uyga kirish",
+  "pass": true
+ },
+ "02_gate_on_foot": {
+  "label": "Darvozani ochish",
+  "opened": [
+   true,
+   1,
+   "open"
+  ],
+  "label2": "Darvozani yopish",
+  "closedAgain": [
+   false,
+   0,
+   "closed"
+  ],
+  "pass": true
+ },
+ "03_closed_gate_blocks_car": {
+  "maxZ": 2.37,
+  "z": 2.37,
+  "x": 8.03,
+  "speed": 0,
+  "pass": true
+ },
+ "04_open_from_car_drive_in_park": {
+  "action": "Darvozani ochish (pult)",
+  "gateOpen": true,
+  "maxZ": 5.1,
+  "z": 5.26,
+  "x": 8.03,
+  "speed": 0.3,
+  "inPad": true,
+  "parkedNotice": true,
+  "saved": true,
+  "pass": true
+ },
+ "05_tuning": {
+  "bought": [
+   true,
+   true,
+   true,
+   true
+  ],
+  "spent": 29700000,
+  "car": {
+   "brakes": 1,
+   "tires": 1,
+   "suspension": 2,
+   "lights": 2
+  },
+  "physics": {
+   "brakeMul": 1.15,
+   "tires": 1
+  },
+  "pass": true
+ },
+ "06_job_taxi": {
+  "started": true,
+  "steps": 2,
+  "done": true,
+  "earned": 128000,
+  "stat": 1,
+  "pass": true
+ },
+ "06_job_delivery": {
+  "started": true,
+  "steps": 2,
+  "done": true,
+  "earned": 91000,
+  "stat": 1,
+  "pass": true
+ },
+ "06_job_courier": {
+  "started": true,
+  "steps": 4,
+  "done": true,
+  "earned": 266000,
+  "stat": 1,
+  "pass": true
+ },
+ "06_job_mechanic": {
+  "started": true,
+  "steps": 2,
+  "done": true,
+  "earned": 200000,
+  "stat": 1,
+  "pass": true
+ },
+ "06_job_farmer": {
+  "started": true,
+  "steps": 6,
+  "done": true,
+  "earned": 293000,
+  "stat": 1,
+  "pass": true
+ },
+ "06_job_cargo": {
+  "started": true,
+  "steps": 2,
+  "done": true,
+  "earned": 296000,
+  "stat": 1,
+  "pass": true
+ },
+ "06_job_workshop": {
+  "started": true,
+  "steps": 4,
+  "done": true,
+  "earned": 300000,
+  "stat": 1,
+  "pass": true
+ },
+ "06_job_shop": {
+  "started": true,
+  "steps": 7,
+  "done": true,
+  "earned": 350000,
+  "stat": 1,
+  "pass": true
+ },
+ "06_job_event": {
+  "started": true,
+  "steps": 5,
+  "done": true,
+  "earned": 355000,
+  "stat": 1,
+  "pass": true
+ },
+ "07_npc_schedule": {
+  "07:30": {
+   "home": 36,
+   "work": 4,
+   "bodies": 5
+  },
+  "10:00": {
+   "work": 36,
+   "home": 4,
+   "bodies": 5
+  },
+  "13:00": {
+   "lunch": 20,
+   "work": 17,
+   "home": 3,
+   "bodies": 5
+  },
+  "16:30": {
+   "home": 14,
+   "work": 25,
+   "shop": 1,
+   "bodies": 5
+  },
+  "19:30": {
+   "stroll": 13,
+   "home(in)": 15,
+   "shop": 10,
+   "work": 1,
+   "home": 1,
+   "bodies": 5
+  },
+  "23:00": {
+   "home(in)": 40,
+   "bodies": 4
+  },
+  "10:00 rain": {
+   "work": 36,
+   "home(in)": 4,
+   "bodies": 5
+  },
+  "pass": true
+ },
+ "08_npc_walk_and_talk": {
+  "walker": "Sevara opa",
+  "role": "office",
+  "movedMetres": 10.8,
+  "bodies": 5,
+  "bodiesInsideWalls": 0,
+  "talkPrompt": "Sevara opa bilan gaplashish",
+  "reply": "Sevara opa (idora xodimi, uyida): Assalomu alaykum! Hozir uyga kirib ketyapman.",
+  "pass": true
+ },
+ "09_seasons_weather": {
+  "bahor/clear": {
+   "leaf": "#ffffff",
+   "alphaTest": 0.45,
+   "grip": 1,
+   "fogFar": 259
+  },
+  "bahor/cloudy": {
+   "leaf": "#ffffff",
+   "alphaTest": 0.45,
+   "grip": 1,
+   "fogFar": 259
+  },
+  "bahor/rain": {
+   "leaf": "#ffffff",
+   "alphaTest": 0.45,
+   "grip": 0.8,
+   "fogFar": 221
+  },
+  "bahor/fog": {
+   "leaf": "#ffffff",
+   "alphaTest": 0.45,
+   "grip": 0.95,
+   "fogFar": 187
+  },
+  "bahor/wind": {
+   "leaf": "#ffffff",
+   "alphaTest": 0.45,
+   "grip": 1,
+   "fogFar": 206
+  },
+  "bahor/dust": {
+   "leaf": "#ffffff",
+   "alphaTest": 0.45,
+   "grip": 0.92,
+   "fogFar": 187
+  },
+  "yoz/clear": {
+   "leaf": "#e8e6c4",
+   "alphaTest": 0.45,
+   "grip": 1,
+   "fogFar": 205
+  },
+  "yoz/cloudy": {
+   "leaf": "#e8e6c4",
+   "alphaTest": 0.45,
+   "grip": 1,
+   "fogFar": 220
+  },
+  "yoz/rain": {
+   "leaf": "#e8e6c4",
+   "alphaTest": 0.45,
+   "grip": 0.8,
+   "fogFar": 195
+  },
+  "yoz/fog": {
+   "leaf": "#e8e6c4",
+   "alphaTest": 0.45,
+   "grip": 0.95,
+   "fogFar": 168
+  },
+  "yoz/wind": {
+   "leaf": "#e8e6c4",
+   "alphaTest": 0.45,
+   "grip": 1,
+   "fogFar": 191
+  },
+  "yoz/dust": {
+   "leaf": "#e8e6c4",
+   "alphaTest": 0.45,
+   "grip": 0.92,
+   "fogFar": 176
+  },
+  "kuz/clear": {
+   "leaf": "#ffb45c",
+   "alphaTest": 0.55,
+   "grip": 1,
+   "fogFar": 197
+  },
+  "kuz/cloudy": {
+   "leaf": "#ffb45c",
+   "alphaTest": 0.55,
+   "grip": 1,
+   "fogFar": 213
+  },
+  "kuz/rain": {
+   "leaf": "#ffb45c",
+   "alphaTest": 0.55,
+   "grip": 0.8,
+   "fogFar": 191
+  },
+  "kuz/fog": {
+   "leaf": "#ffb45c",
+   "alphaTest": 0.55,
+   "grip": 0.95,
+   "fogFar": 165
+  },
+  "kuz/wind": {
+   "leaf": "#ffb45c",
+   "alphaTest": 0.55,
+   "grip": 1,
+   "fogFar": 189
+  },
+  "kuz/dust": {
+   "leaf": "#ffb45c",
+   "alphaTest": 0.55,
+   "grip": 0.92,
+   "fogFar": 174
+  },
+  "qish/clear": {
+   "leaf": "#b8a890",
+   "alphaTest": 0.86,
+   "grip": 0.95,
+   "fogFar": 196
+  },
+  "qish/cloudy": {
+   "leaf": "#b8a890",
+   "alphaTest": 0.86,
+   "grip": 0.95,
+   "fogFar": 212
+  },
+  "qish/rain": {
+   "leaf": "#b8a890",
+   "alphaTest": 0.86,
+   "grip": 0.76,
+   "fogFar": 191
+  },
+  "qish/fog": {
+   "leaf": "#b8a890",
+   "alphaTest": 0.86,
+   "grip": 0.9,
+   "fogFar": 165
+  },
+  "qish/wind": {
+   "leaf": "#b8a890",
+   "alphaTest": 0.86,
+   "grip": 0.95,
+   "fogFar": 189
+  },
+  "qish/dust": {
+   "leaf": "#b8a890",
+   "alphaTest": 0.86,
+   "grip": 0.87,
+   "fogFar": 174
+  },
+  "autoSeasonDay8": "#e8e6c4",
+  "pass": true
+ },
+ "10_event_navruz": {
+  "active": "Navro‘z sayli",
+  "crowd": 14,
+  "decorObjects": 103,
+  "prompt": "Navro‘z sayli: yordam berish",
+  "taskStarted": true,
+  "taskDone": true,
+  "repGain": 10,
+  "earned": 268000,
+  "cleanedUp": true,
+  "pass": true
+ },
+ "10_event_hashar": {
+  "active": "Mahalla hashari",
+  "crowd": 10,
+  "decorObjects": 103,
+  "prompt": "Mahalla hashari: yordam berish",
+  "taskStarted": true,
+  "taskDone": true,
+  "repGain": 10,
+  "earned": 150000,
+  "cleanedUp": true,
+  "pass": true
+ },
+ "10_event_futbol": {
+  "active": "Futbol: mahalliy o‘yin",
+  "crowd": 16,
+  "decorObjects": 91,
+  "prompt": "Futbol: mahalliy o‘yin: yordam berish",
+  "taskStarted": true,
+  "taskDone": true,
+  "repGain": 10,
+  "earned": 230000,
+  "cleanedUp": true,
+  "pass": true
+ },
+ "10_event_toy": {
+  "active": "To‘y tayyorgarligi",
+  "crowd": 12,
+  "decorObjects": 141,
+  "prompt": "Sarbon S4 Classic — begona, qulflangan · qulfni ochish",
+  "taskStarted": true,
+  "taskDone": true,
+  "repGain": 10,
+  "earned": 300000,
+  "cleanedUp": true,
+  "pass": true
+ },
+ "10_event_bozor": {
+  "active": "Bozor kuni",
+  "crowd": 16,
+  "decorObjects": 118,
+  "prompt": "Bozor do‘koniga kirish",
+  "taskStarted": true,
+  "taskDone": true,
+  "repGain": 10,
+  "earned": 163000,
+  "cleanedUp": true,
+  "pass": true
+ },
+ "11_save_reload": {
+  "version": 2,
+  "loaded": true,
+  "before": {
+   "cash": 973690000,
+   "bank": 0,
+   "car": "konsept",
+   "brakes": 1,
+   "tires": 1,
+   "susp": 2,
+   "lights": 2,
+   "vx": 109.16,
+   "vz": 201.29,
+   "gateOpen": true,
+   "rep": 50,
+   "jobs": "{\"taxi\":1,\"delivery\":1,\"courier\":1,\"mechanic\":1,\"farmer\":1,\"cargo\":1,\"workshop\":1,\"shop\":1,\"event\":1,\"event-navruz\":1,\"event-hashar\":1,\"event-futbol\":1,\"event-toy\":1,\"event-bozor\":1}",
+   "day": 1
+  },
+  "after": {
+   "cash": 973690000,
+   "bank": 0,
+   "car": "konsept",
+   "brakes": 1,
+   "tires": 1,
+   "susp": 2,
+   "lights": 2,
+   "vx": 109.16,
+   "vz": 201.29,
+   "gateOpen": true,
+   "rep": 50,
+   "jobs": "{\"taxi\":1,\"delivery\":1,\"courier\":1,\"mechanic\":1,\"farmer\":1,\"cargo\":1,\"workshop\":1,\"shop\":1,\"event\":1,\"event-navruz\":1,\"event-hashar\":1,\"event-futbol\":1,\"event-toy\":1,\"event-bozor\":1}",
+   "day": 1
+  },
+  "identical": true,
+  "missionLog": 14,
+  "messages": 40,
+  "pass": true
+ },
+ "12_old_v1_save": {
+  "loaded": true,
+  "cash": 12345678,
+  "bank": 555000,
+  "balancesKept": true,
+  "tuningDefaults": [
+   0,
+   0
+  ],
+  "homeGateDefaultClosed": true,
+  "newGameAfter": {
+   "cash": 1000000000,
+   "bank": 0
+  },
+  "pass": true
+ },
+ "13_phone_apps": {
+  "Xarita": {
+   "button": true,
+   "title": "G‘uzor xaritasi",
+   "chars": 356
+  },
+  "Bank": {
+   "button": true,
+   "title": "Bank",
+   "chars": 253,
+   "deposit": {
+    "cashDelta": -100000,
+    "bankDelta": 100000
+   }
+  },
+  "Ishlar": {
+   "button": true,
+   "title": "Ishlar",
+   "chars": 1432
+  },
+  "Avtobozor": {
+   "button": true,
+   "title": "Avtosalon",
+   "chars": 750
+  },
+  "Uylar": {
+   "button": true,
+   "title": "Ko‘chmas mulk",
+   "chars": 1470,
+   "gpsHome": {
+    "waypoint": true,
+    "closed": true
+   }
+  },
+  "Xabarlar": {
+   "button": true,
+   "title": "Xabarlar",
+   "chars": 130
+  },
+  "Garaj": {
+   "button": true,
+   "title": "Garaj (masofadan)",
+   "chars": 196
+  },
+  "Sozlamalar": {
+   "button": true,
+   "title": "Telefon sozlamalari",
+   "chars": 151,
+   "lightTheme": true
+  },
+  "pass": true
+ },
+ "14_player_menu": {
+  "entries": [
+   "IIPauza",
+   "XXarita",
+   "YYutuqlar",
+   "IIshlar",
+   "GGaraj",
+   "AAvtosalon",
+   "MKo‘chmas mulk",
+   "BBank",
+   "NInventar",
+   "SSozlamalar",
+   "3DDunyo muharriri",
+   "DDev: ob-havo"
+  ],
+  "pass": true
+ },
+ "page_errors": [],
+ "summary": {
+  "sections": 26,
+  "failed": []
+ }
+}

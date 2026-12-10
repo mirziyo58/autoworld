@@ -1,0 +1,17 @@
+{
+  "name": "Sarbon Konsept",
+  "price": 900000000,
+  "weight": 0,
+  "modelLow": "sports/konsept/model.low.glb",
+  "rotateY": 0,
+  "dims": { "length": 4.36, "width": 1.98, "height": 1.15, "wheelbase": 2.72, "wheelRadius": 0.35 },
+  "perf": { "maxSpeedKmh": 235 },
+  "license": {
+    "title": "Car Concept (glTF Sample Asset)",
+    "author": "Khronos Group / Darmstadt Graphics Group; based on the CC0 \"Free Concept Car 004\" by Unity Fan",
+    "license": "CC BY 4.0",
+    "source": "https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept",
+    "downloaded": "2026-11-14",
+    "modifications": "Khronos logos removed, glass transmission replaced by alpha blending, single paint variant, meshes simplified 213k → 112k triangles, 2K textures → 1K, meshopt compression (tools/gltf/prepare-car.mjs)"
+  }
+}

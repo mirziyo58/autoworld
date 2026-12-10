@@ -1,0 +1,77 @@
+{
+ "rig": {
+  "wheels": 4,
+  "calipersOnSteer": [
+   1,
+   1,
+   1,
+   1
+  ],
+  "paint": [
+   "Paint 2 Carmine",
+   "Paint 1 Carmine"
+  ],
+  "head": 1,
+  "brake": 2,
+  "left": 1,
+  "right": 1,
+  "doors": [
+   [
+    "BodyDoorRColor1",
+    -1,
+    1
+   ],
+   [
+    "BodyDoorLColor1",
+    1,
+    -1
+   ]
+  ],
+  "steeringWheel": "InteriorSteeringCylinder",
+  "cockpit": {
+   "seat": [
+    0,
+    -0.16,
+    0.17
+   ],
+   "passenger": [
+    -0.5,
+    -0.16,
+    -0.56
+   ],
+   "eye": [
+    0,
+    1.06,
+    0.24
+   ]
+  }
+ },
+ "handling_tires0_clear": {
+  "t0_100": 6.1,
+  "brake100_0_m": 31.4,
+  "circle_diameter_m": 38.5,
+  "circle_speed_kmh": 46,
+  "topSpeedCap": 235
+ },
+ "handling_tires0_rain": {
+  "t0_100": 6.1,
+  "brake100_0_m": 37.4,
+  "circle_diameter_m": 49,
+  "circle_speed_kmh": 48,
+  "topSpeedCap": 235
+ },
+ "handling_tires3_rain": {
+  "t0_100": 6.1,
+  "brake100_0_m": 31.4,
+  "circle_diameter_m": 36.3,
+  "circle_speed_kmh": 46,
+  "topSpeedCap": 235
+ },
+ "tuned": {
+  "paint": "#1f4f8a",
+  "rims": [
+   "#c5a253"
+  ]
+ },
+ "page_errors": []
+}

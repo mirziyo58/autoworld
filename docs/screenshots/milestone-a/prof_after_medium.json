@@ -1,0 +1,22 @@
+{
+ "medium": {
+  "preset_active": "medium",
+  "views": {
+   "street": {
+    "calls": 1112,
+    "tris": 2142601,
+    "ms": 2216
+   },
+   "yard": {
+    "calls": 1158,
+    "tris": 2001053,
+    "ms": 35
+   },
+   "gate": {
+    "calls": 1062,
+    "tris": 2152981,
+    "ms": 28
+   }
+  }
+ }
+}

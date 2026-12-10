@@ -1,0 +1,22 @@
+{
+ "low": {
+  "preset_active": "low",
+  "views": {
+   "street": {
+    "calls": 646,
+    "tris": 1313169,
+    "ms": 1793
+   },
+   "yard": {
+    "calls": 672,
+    "tris": 1159477,
+    "ms": 20
+   },
+   "gate": {
+    "calls": 617,
+    "tris": 1340031,
+    "ms": 24
+   }
+  }
+ }
+}

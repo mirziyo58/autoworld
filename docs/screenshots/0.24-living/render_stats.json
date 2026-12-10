@@ -1,0 +1,66 @@
+{
+ "a1_courtyard_from_ayvon.png": {
+  "calls": 887,
+  "triangles": 1539841
+ },
+ "a9_tapchan_pergola.png": {
+  "calls": 815,
+  "triangles": 1475124
+ },
+ "a2_courtyard_aerial.png": {
+  "calls": 536,
+  "triangles": 1502541
+ },
+ "a3_car_closeup.png": {
+  "calls": 855,
+  "triangles": 1503809
+ },
+ "a4_sitting_area.png": {
+  "calls": 784,
+  "triangles": 1430586
+ },
+ "a5_street_gate_closed.png": {
+  "calls": 1585,
+  "triangles": 2480902
+ },
+ "a6_street_gate_open.png": {
+  "calls": 1215,
+  "triangles": 2111970
+ },
+ "a8_street_view.png": {
+  "calls": 1279,
+  "triangles": 2111351
+ },
+ "a7_driver_seated.png": {
+  "calls": 673,
+  "triangles": 1454186
+ },
+ "b1_season_autumn.png": {
+  "calls": 1212,
+  "triangles": 2089128
+ },
+ "b2_season_winter_fog.png": {
+  "calls": 1146,
+  "triangles": 2016864
+ },
+ "b3_season_summer_dust.png": {
+  "calls": 928,
+  "triangles": 1793550
+ },
+ "b4_season_spring_rain.png": {
+  "calls": 1048,
+  "triangles": 1915424
+ },
+ "c1_event_navruz.png": {
+  "calls": 1063,
+  "triangles": 1719575
+ },
+ "c2_event_toy.png": {
+  "calls": 814,
+  "triangles": 961465
+ },
+ "d1_npc_talk.png": {
+  "calls": 560,
+  "triangles": 1203295
+ }
+}

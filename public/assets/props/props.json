@@ -1,0 +1,113 @@
+{
+ "source": "Poly Haven (https://polyhaven.com)",
+ "license": "CC0 1.0 Universal",
+ "downloaded": "2026-11-14",
+ "note": "1k glTF versions, textures 512 px, simplified and meshopt-compressed (tools/gltf/fetch-polyhaven.py, optimize-prop.mjs)",
+ "props": {
+  "barrel_03": {
+   "page": "https://polyhaven.com/a/barrel_03",
+   "file": "barrel_03.glb",
+   "bytes": 161156
+  },
+  "brass_pot_01": {
+   "page": "https://polyhaven.com/a/brass_pot_01",
+   "file": "brass_pot_01.glb",
+   "bytes": 118052
+  },
+  "flower_gazania": {
+   "page": "https://polyhaven.com/a/flower_gazania",
+   "file": "flower_gazania.glb",
+   "bytes": 300612
+  },
+  "garden_hose_wall_mounted_01": {
+   "page": "https://polyhaven.com/a/garden_hose_wall_mounted_01",
+   "file": "garden_hose_wall_mounted_01.glb",
+   "bytes": 189236
+  },
+  "metal_trash_can": {
+   "page": "https://polyhaven.com/a/metal_trash_can",
+   "file": "metal_trash_can.glb",
+   "bytes": 412040
+  },
+  "old_tyre": {
+   "page": "https://polyhaven.com/a/old_tyre",
+   "file": "old_tyre.glb",
+   "bytes": 175472
+  },
+  "outdoor_table_chair_set_01": {
+   "page": "https://polyhaven.com/a/outdoor_table_chair_set_01",
+   "file": "outdoor_table_chair_set_01.glb",
+   "bytes": 340616
+  },
+  "painted_wooden_bench": {
+   "page": "https://polyhaven.com/a/painted_wooden_bench",
+   "file": "painted_wooden_bench.glb",
+   "bytes": 137184
+  },
+  "planter_box_01": {
+   "page": "https://polyhaven.com/a/planter_box_01",
+   "file": "planter_box_01.glb",
+   "bytes": 189876
+  },
+  "plastic_broom": {
+   "page": "https://polyhaven.com/a/plastic_broom",
+   "file": "plastic_broom.glb",
+   "bytes": 105456
+  },
+  "plastic_monobloc_chair_01": {
+   "page": "https://polyhaven.com/a/plastic_monobloc_chair_01",
+   "file": "plastic_monobloc_chair_01.glb",
+   "bytes": 200788
+  },
+  "potted_plant_01": {
+   "page": "https://polyhaven.com/a/potted_plant_01",
+   "file": "potted_plant_01.glb",
+   "bytes": 421820
+  },
+  "potted_plant_02": {
+   "page": "https://polyhaven.com/a/potted_plant_02",
+   "file": "potted_plant_02.glb",
+   "bytes": 295608
+  },
+  "potted_plant_04": {
+   "page": "https://polyhaven.com/a/potted_plant_04",
+   "file": "potted_plant_04.glb",
+   "bytes": 215856
+  },
+  "shrub_01": {
+   "page": "https://polyhaven.com/a/shrub_01",
+   "file": "shrub_01.glb",
+   "bytes": 222756
+  },
+  "shrub_03": {
+   "page": "https://polyhaven.com/a/shrub_03",
+   "file": "shrub_03.glb",
+   "bytes": 188220
+  },
+  "shrub_04": {
+   "page": "https://polyhaven.com/a/shrub_04",
+   "file": "shrub_04.glb",
+   "bytes": 176384
+  },
+  "tree_small_02": {
+   "page": "https://polyhaven.com/a/tree_small_02",
+   "file": "tree_small_02.glb",
+   "bytes": 814808
+  },
+  "watering_can_metal_01": {
+   "page": "https://polyhaven.com/a/watering_can_metal_01",
+   "file": "watering_can_metal_01.glb",
+   "bytes": 211044
+  },
+  "wooden_bucket_01": {
+   "page": "https://polyhaven.com/a/wooden_bucket_01",
+   "file": "wooden_bucket_01.glb",
+   "bytes": 185852
+  },
+  "wooden_ladder": {
+   "page": "https://polyhaven.com/a/wooden_ladder",
+   "file": "wooden_ladder.glb",
+   "bytes": 192592
+  }
+ }
+}

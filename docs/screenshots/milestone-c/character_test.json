@@ -1,0 +1,103 @@
+{
+ "walk": {
+  "speed": 0.9,
+  "pelvisOffsetMax": 0.02,
+  "pelvisOffsetAvg": 0.01,
+  "rates": {
+   "walk": 0.72,
+   "run": 0.75,
+   "sprint": 0.8
+  },
+  "weights": {
+   "idle": 0,
+   "walk": 1,
+   "run": 0,
+   "sprint": 0
+  },
+  "lean": {
+   "roll": 0,
+   "pitch": 0.011
+  }
+ },
+ "run": {
+  "speed": 3.4,
+  "pelvisOffsetMax": 0.07,
+  "pelvisOffsetAvg": 0.04,
+  "rates": {
+   "walk": 1.9,
+   "run": 1.31,
+   "sprint": 0.8
+  },
+  "weights": {
+   "idle": 0,
+   "walk": 0,
+   "run": 1,
+   "sprint": 0
+  },
+  "lean": {
+   "roll": 0,
+   "pitch": 0.041
+  }
+ },
+ "sprint": {
+  "speed": 6.4,
+  "pelvisOffsetMax": 0.19,
+  "pelvisOffsetAvg": 0.11,
+  "rates": {
+   "walk": 1.9,
+   "run": 1.75,
+   "sprint": 1.25
+  },
+  "weights": {
+   "idle": 0,
+   "walk": 0,
+   "run": 0,
+   "sprint": 1
+  },
+  "lean": {
+   "roll": 0,
+   "pitch": 0.077
+  }
+ },
+ "turn": {
+  "speed": 3.4,
+  "pelvisOffsetMax": 0.11,
+  "pelvisOffsetAvg": 0.11,
+  "rates": {
+   "walk": 1.9,
+   "run": 1.31,
+   "sprint": 0.8
+  },
+  "weights": {
+   "idle": 0,
+   "walk": 0,
+   "run": 1,
+   "sprint": 0
+  },
+  "lean": {
+   "roll": -0.132,
+   "pitch": 0.041
+  }
+ },
+ "stop": {
+  "speed": 0,
+  "pelvisOffsetMax": 0.01,
+  "pelvisOffsetAvg": 0.01,
+  "rates": {
+   "walk": 0.5,
+   "run": 0.75,
+   "sprint": 0.8
+  },
+  "weights": {
+   "idle": 1,
+   "walk": 0,
+   "run": 0,
+   "sprint": 0
+  },
+  "lean": {
+   "roll": -0.0,
+   "pitch": -0.0
+  }
+ },
+ "page_errors": []
+}
